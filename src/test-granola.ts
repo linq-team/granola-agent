@@ -54,7 +54,7 @@ async function main() {
   let iterations = 0;
 
   while (iterations++ < 10) {
-    const response = await anthropic.messages.create({ model: 'claude-sonnet-4-20250514', max_tokens: 1024, system: 'You are a meeting assistant. Use Granola tools to answer. Be concise.', tools, messages });
+    const response = await anthropic.messages.create({ model: 'claude-opus-4-8', max_tokens: 1024, system: 'You are a meeting assistant. Use Granola tools to answer. Be concise.', tools, messages });
     const toolResults: Anthropic.ToolResultBlockParam[] = [];
 
     for (const block of response.content) {
