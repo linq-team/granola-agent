@@ -169,7 +169,7 @@ export async function chat(chatId: string, userMessage: string, chatContext: Cha
 
     while (maxIterations-- > 0) {
       const response = await client.messages.create({
-        model: 'claude-sonnet-4-20250514',
+        model: 'claude-opus-4-8',
         max_tokens: 1024,
         system: buildSystemPrompt(chatContext),
         tools,

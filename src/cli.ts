@@ -78,7 +78,7 @@ async function main() {
 
     while (maxIterations-- > 0) {
       const response = await anthropic.messages.create({
-        model: 'claude-sonnet-4-20250514',
+        model: 'claude-opus-4-8',
         max_tokens: 1024,
         system: SYSTEM,
         tools,
